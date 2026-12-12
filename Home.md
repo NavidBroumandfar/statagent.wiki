@@ -1,8 +1,11 @@
 # StatAgent
 
-<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/statagent/images/guide.png" alt="A sample histogram compared with the generating distribution.">
-
 **Would you trust an automated recommendation about which distribution to use?** Start with count data whose origin you already know. That gives you a way to challenge the recommendation.
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/statagent/7f8d220bbf901ed23b8f4cfc43d6307298766bc7/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/statagent/7f8d220bbf901ed23b8f4cfc43d6307298766bc7/docs/visuals/workflow.svg" alt="The default demo uses rules to select a statistical method. The report separates successful and failed analyses.">
+</picture>
 
 ## Compare the recommendation with a known baseline
 
