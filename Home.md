@@ -1,5 +1,7 @@
 # StatAgent
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/statagent/images/guide.png" alt="A sample histogram compared with the generating distribution.">
+
 **Would you trust an automated recommendation about which distribution to use?** Start with count data whose origin you already know. That gives you a way to challenge the recommendation.
 
 ## Compare the recommendation with a known baseline
