@@ -1,5 +1,17 @@
-## StatAgent
+# StatAgent
 
-How do you choose a statistical method and explain why it fits? Follow the analysis on synthetic data.
+**Would you trust an automated recommendation about which distribution to use?** Start with count data whose origin you already know. That gives you a way to challenge the recommendation.
 
-[Explore the project](https://github.com/NavidBroumandfar/statagent)
+## Compare the recommendation with a known baseline
+
+After the [local installation](https://github.com/NavidBroumandfar/statagent/blob/main/README.md), run the [portfolio example](https://github.com/NavidBroumandfar/statagent/blob/main/examples/portfolio_demo.py) from the repository root.
+
+```bash
+python examples/portfolio_demo.py
+```
+
+1. Check the input. The example uses a fixed random seed of 42 and draws 100 negative binomial observations with parameters `n=10` and `p=0.3`.
+2. Read the report for the goal `understand_distribution`. Look for the method selected by the rules. The example prints an extra statistics section when the negative binomial analysis is available.
+3. Compare the reported mean and variance with the baseline computed from the generating parameters. Inspect the size of the difference before drawing a conclusion.
+
+The example uses `use_llm=False`. A match here illustrates how the selection rules behave on one synthetic sample. For a stronger test, try samples from several distributions and record when the selector chooses poorly.
